@@ -1,0 +1,11 @@
+[
+  {
+    "model": "SVM (LinearSVC, C=10.0)",
+    "accuracy": 0.865,
+    "precision": 0.8708,
+    "recall": 0.8863,
+    "f1_score": 0.8785,
+    "roc_auc": 0.9445,
+    "uses_scaled": true
+  }
+]
