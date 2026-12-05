@@ -1,7 +1,3 @@
-# Generated processed data and large model binaries (run notebooks 01-04 to regenerate)
-data/processed/
-models/*.joblib
-
 # Python & Jupyter artifacts
 __pycache__/
 *.py[cod]
