@@ -1,8 +1,8 @@
 {
-  "best_model_name": "Random Forest",
-  "source_file": "random_forest.joblib",
+  "best_model_name": "XGBoost",
+  "source_file": "xgboost.joblib",
   "uses_scaled": false,
-  "roc_auc": 0.9751,
-  "f1_score": 0.9205,
-  "accuracy": 0.9119
+  "roc_auc": 0.9843,
+  "f1_score": 0.9349,
+  "accuracy": 0.9274
 }
