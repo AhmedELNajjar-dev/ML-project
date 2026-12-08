@@ -2,7 +2,7 @@
   "best_model_name": "Random Forest",
   "source_file": "random_forest.joblib",
   "uses_scaled": false,
-  "roc_auc": 0.9743,
-  "f1_score": 0.9194,
-  "accuracy": 0.9103
+  "roc_auc": 0.9751,
+  "f1_score": 0.9205,
+  "accuracy": 0.9119
 }

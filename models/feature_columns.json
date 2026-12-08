@@ -13,7 +13,6 @@
   "interest_rate",
   "debt_to_income_ratio",
   "loan_to_income_ratio",
-  "payment_to_income_ratio",
   "occupation_status_Employed",
   "occupation_status_Self-Employed",
   "occupation_status_Student",

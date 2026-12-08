@@ -64,7 +64,6 @@ with st.form("loan_form"):
 if submitted:
     debt_to_income = round(current_debt / max(annual_income, 1), 3)
     loan_to_income = round(loan_amount / max(annual_income, 1), 3)
-    payment_to_income = round((loan_amount * (interest_rate / 100.0) / 12.0) / max(annual_income / 12.0, 1), 3)
 
     raw_row = pd.DataFrame([{
         "age": age,
@@ -84,7 +83,6 @@ if submitted:
         "interest_rate": interest_rate,
         "debt_to_income_ratio": debt_to_income,
         "loan_to_income_ratio": loan_to_income,
-        "payment_to_income_ratio": payment_to_income,
     }])
 
     encoded = pd.get_dummies(raw_row, columns=["occupation_status", "product_type", "loan_intent"], dtype=int)
